@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeri — Obruk</title>
+  <meta name="description" content="Obruk galeri: Anadolu mutfağı, iç mekân ve Çatalhöyük'ten ilham alan sofralar.">
+  <meta name="theme-color" content="#fdf8ee">
+  <link rel="icon" href="assets/img/web/logo-koyu.webp">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="galeri">
+
+  <header data-site-header></header>
+
+  <main>
+    <!-- ahesterestaurant.com/gallery örneği: bölünmüş tam ekran açılış -->
+    <section class="galeri-ust">
+      <img src="assets/img/web/galeri-yemek.webp" alt="Bakır sahanda Anadolu yemeği" width="240" height="266">
+      <img src="assets/img/web/galeri-ic-mekan.webp" alt="Obruk iç mekân" width="373" height="266">
+      <div class="galeri-ust__baslik">
+        <h1 data-i18n="galeri_baslik">galeri</h1>
+        <a href="#izgara" aria-label="Aşağı kaydır">↓</a>
+      </div>
+    </section>
+
+    <!-- Stok/geçici fotoğraflar: gerçek çekimler gelince değiştirilecek -->
+    <section class="galeri-izgara" id="izgara" aria-label="Fotoğraflar">
+      <button type="button"><img src="assets/img/web/catalhoyuk-boga.webp" alt="Çatalhöyük boğa kabartması" loading="lazy" width="1400" height="934"></button>
+      <button type="button"><img src="assets/img/web/ic-mekan-kemer.webp" alt="Kemerli pencereli salon" loading="lazy" width="246" height="214"></button>
+      <button type="button" class="genis"><img src="assets/img/web/catalhoyuk-genis.webp" alt="Çatalhöyük ören yeri" loading="lazy" width="1800" height="829"></button>
+      <button type="button"><img src="assets/img/web/galeri-ates.webp" alt="Ateşte pişirme" loading="lazy" width="119" height="266"></button>
+      <button type="button"><img src="assets/img/web/catalhoyuk-duvar.webp" alt="Çatalhöyük duvar resimleri" loading="lazy" width="1400" height="934"></button>
+      <button type="button" class="genis"><img src="assets/img/web/hero.webp" alt="Çatalhöyük kazısında boğa boynuzlu sekiler" loading="lazy" width="982" height="479"></button>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+
+  <script src="assets/js/en.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

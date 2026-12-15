@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kariyer — Obruk</title>
+  <meta name="description" content="Sofraya katılın: Obruk ekibine katılmak, grup davetleri ve özel organizasyonlar için bize yazın.">
+  <meta name="theme-color" content="#fdf8ee">
+  <link rel="icon" href="assets/img/web/logo-koyu.webp">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="kariyer">
+
+  <header data-site-header></header>
+
+  <main class="sayfa">
+    <div class="kap kariyer">
+      <div class="kariyer__sol kay">
+        <h1 class="baslik" data-i18n="kariyer_baslik">Sofraya katılın.</h1>
+        <p data-i18n="kariyer_metin">Ekibimize katılmak ya da grup davetleri ve özel organizasyonlar için bize yazın.</p>
+        <a href="mailto:kariyer@obrukistanbul.com">kariyer@obrukistanbul.com</a>
+      </div>
+
+      <!-- data-endpoint: sunucu tarafı gönderim adresi tanımlanınca buraya yazılır (ör. /kariyer-gonder.php) -->
+      <form id="kariyer-formu" class="kay kay--sag" novalidate data-endpoint="">
+        <div class="form-alan">
+          <label for="k-ad" data-i18n="k_ad">Ad Soyad</label>
+          <input id="k-ad" name="ad" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-alan">
+          <label for="k-eposta" data-i18n="k_eposta">E-posta</label>
+          <input id="k-eposta" name="eposta" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-alan">
+          <label for="k-telefon" data-i18n="k_telefon">Telefon</label>
+          <input id="k-telefon" name="telefon" type="tel" autocomplete="tel" required>
+        </div>
+        <div class="form-alan">
+          <label for="k-pozisyon" data-i18n="k_pozisyon">Pozisyon</label>
+          <select id="k-pozisyon" name="pozisyon" required>
+            <option value="" data-i18n="k_sec">Seçiniz</option>
+            <option data-i18n="k_p1">Mutfak ekibi</option>
+            <option data-i18n="k_p2">Servis ekibi</option>
+            <option data-i18n="k_p3">Bar</option>
+            <option data-i18n="k_p4">Yönetim</option>
+            <option data-i18n="k_p5">Grup daveti / özel organizasyon</option>
+            <option data-i18n="k_p6">Diğer</option>
+          </select>
+        </div>
+        <div class="form-alan">
+          <div class="dosya">
+            <label for="k-cv" data-i18n="k_ozgecmis">Özgeçmiş</label>
+            <span><span data-dosya-ad data-i18n="k_dosya">Dosya yükle</span><svg width="12" height="14" viewBox="0 0 12 14" fill="none" stroke="#30231c" stroke-width="1.4"><path d="M6 14V3M1.5 7.5 6 3l4.5 4.5M0 .7h12"/></svg></span>
+            <input id="k-cv" name="ozgecmis" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+          </div>
+        </div>
+        <p class="form-not" data-i18n="k_not">PDF veya Word, en fazla 5 MB</p>
+        <div class="form-alan">
+          <label for="k-mesaj" data-i18n="k_mesaj">Mesaj</label>
+          <textarea id="k-mesaj" name="mesaj" rows="3"></textarea>
+        </div>
+        <button class="btn" type="submit" data-i18n="k_gonder">Gönder</button>
+        <p class="form-durum" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer data-site-footer></footer>
+
+  <script src="assets/js/en.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

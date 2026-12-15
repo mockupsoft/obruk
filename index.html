@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Obruk — Neo Anatolian Cuisine · Çengelköy, İstanbul</title>
+  <meta name="description" content="Çatalhöyük'ten İstanbul'a 9.000 yıllık bir sofra. Obruk, Anadolu'nun kadim mutfak hafızasını bugünün sofrasına taşıyor.">
+  <meta property="og:title" content="Obruk — Neo Anatolian Cuisine">
+  <meta property="og:image" content="assets/img/web/hero.webp">
+  <meta name="theme-color" content="#fdf8ee">
+  <link rel="icon" href="assets/img/web/logo-koyu.webp">
+  <link rel="preload" href="assets/fonts/Moderat-Condensed-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="ana-sayfa">
+
+  <header data-site-header class="site-header--ust"></header>
+
+  <main>
+    <!-- Hero: video banner (video gelene kadar Çatalhöyük kazı fotoğrafı) -->
+    <section class="hero" aria-label="Obruk">
+      <img class="hero__medya" src="assets/img/web/hero.webp" alt="Çatalhöyük kazısında boğa boynuzlu sekiler" width="982" height="479" fetchpriority="high">
+      <!-- Video hazır olunca:
+      <video class="hero__medya" autoplay muted loop playsinline poster="assets/img/web/hero.webp">
+        <source src="assets/video/hero.mp4" type="video/mp4">
+      </video> -->
+    </section>
+
+    <!-- Hikaye özeti -->
+    <section class="giris">
+      <div class="kap">
+        <div class="giris__metin kay kay--yukari">
+          <p data-i18n="giris_1">Konya Ovası'nda, Çatalhöyük'te insanlar 9.000 yılı aşkın bir süre önce toprağı işliyor,<br>tahılı öğütüyor ve yemeklerini ateşte pişiriyordu. Obruk bu kadim mutfak hafızasından doğdu.</p>
+          <p data-i18n="giris_2">Ürünün doğasına, mevsimine ve geldiği toprağa saygı duyuyor;<br>Anadolu'nun geleneksel lezzetlerini bugünün sofrası için yeniden yorumluyoruz.</p>
+        </div>
+        <img class="giris__soylem kay" src="assets/img/web/catalhoyuk-istanbul.webp" alt="Çatalhöyük — İstanbul" width="1000" height="178" loading="lazy">
+        <a class="ok-link" href="hikaye.html"><span data-i18n="devamini_gor">Devamını gör</span><span data-ikon="ok"></span></a>
+      </div>
+    </section>
+
+    <!-- Neo Anatolian Cuisine + menü -->
+    <section class="neo">
+      <div class="kap neo__ic">
+        <img class="neo__yelpaze kay" src="assets/img/web/menu-yelpaze.webp" alt="Obruk menüsü" width="800" height="873" loading="lazy">
+        <div class="neo__sag kay kay--sag">
+          <img src="assets/img/web/neo-anatolian.webp" alt="Neo Anatolian Cuisine" width="900" height="500" loading="lazy">
+          <a class="btn" data-menu-pdf href="assets/docs/obruk-menu.pdf"><span data-i18n="menuyu_indir">Menüyü indir</span><span data-ikon="indir"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rezervasyon bandı -->
+    <section class="bant">
+      <img class="bant__arka" src="assets/img/web/galeri-ic-mekan.webp" alt="" aria-hidden="true" loading="lazy">
+      <div class="kap bant__ic kay kay--yukari">
+        <p data-i18n="bant">Anadolu'nun kadim mutfak hafızasını; ürünün doğasına, mevsimine ve geldiği toprağa saygıyla bugünün sofrasına taşıyoruz. Her tabağın ardında bir bölgenin, bir geleneğin ve nesilden nesile aktarılan bir tarifin hikâyesi var.</p>
+        <a class="btn btn--acik" data-rezervasyon href="iletisim.html#rezervasyon" data-i18n="rezervasyon">Rezervasyon</a>
+      </div>
+    </section>
+
+    <!-- Galeri önizleme -->
+    <div class="desen-serit" aria-hidden="true"></div>
+    <section class="galeri-onizleme" aria-label="Galeri">
+      <div class="kap">
+        <div class="serit kay">
+          <div class="serit__iz" tabindex="0">
+            <figure><img src="assets/img/web/galeri-yemek.webp" alt="Bakır sahanda Anadolu yemeği" width="240" height="266" loading="lazy"></figure>
+            <figure><img src="assets/img/web/galeri-ic-mekan.webp" alt="Obruk iç mekân" width="373" height="266" loading="lazy"></figure>
+            <figure><img src="assets/img/web/galeri-ates.webp" alt="Ateşte pişirme" width="119" height="266" loading="lazy" style="aspect-ratio:240/266"></figure>
+            <figure><img src="assets/img/web/ic-mekan-kemer.webp" alt="Kemerli pencereli salon" width="246" height="214" loading="lazy"></figure>
+            <figure><img src="assets/img/web/catalhoyuk-boga.webp" alt="Çatalhöyük boğa kabartması" width="1400" height="933" loading="lazy"></figure>
+            <figure><img src="assets/img/web/catalhoyuk-duvar.webp" alt="Çatalhöyük duvar resimleri" width="1400" height="933" loading="lazy"></figure>
+          </div>
+          <button class="serit__ok serit__ok--sol" type="button" aria-label="Önceki"><svg viewBox="0 0 22 54" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 2 3 27l17 25"/></svg></button>
+          <button class="serit__ok serit__ok--sag" type="button" aria-label="Sonraki"><svg viewBox="0 0 22 54" fill="none" stroke="currentColor" stroke-width="2"><path d="m2 2 17 25L2 52"/></svg></button>
+        </div>
+        <div class="ortala"><a class="ok-link" href="galeri.html"><span data-i18n="tumunu_gor">Tümünü gör</span><span data-ikon="ok"></span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+
+  <script src="assets/js/en.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
