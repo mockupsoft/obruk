@@ -22,18 +22,10 @@
     ok: '<svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M0 5h20M16 1l4 4-4 4"/></svg>',
     indir: '<svg viewBox="0 0 12 14" width="12" height="14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 0v11M1.5 6.5 6 11l4.5-4.5M0 13.3h12"/></svg>'
   };
-  // Organik (el çizimi) halka — footer sosyal ikonları
-  var HALKALAR = [
-    "M21 2.5c7 .2 15.8 3.6 17.6 10.4 2 7.6-1.2 17.2-7.4 21.8-6.4 4.7-17.4 5.5-23.6.2C1.9 30.3 1.4 20.2 4 12.9 6.4 6.3 13.9 2.3 21 2.5z",
-    "M19 3.2c7.8-.9 16.3 3.4 18.4 11 2 7.4-2.4 16.8-9 20.6-6.9 4-16.6 3.3-22.2-2.6C1.3 27.1 2 16.8 5.8 10.6 8.6 6 13.6 3.8 19 3.2z",
-    "M22.4 3c6.5.6 13.6 4.6 15 11.4 1.5 7.4-2.3 15.7-8.7 19.6-6.6 4-16.9 4.2-22.3-1.6C1.6 27.2 2.2 18.6 5 12.4 8 5.8 15.4 2.4 22.4 3z",
-    "M20.5 2.8c7.2.4 14.7 4 16.8 11 2.2 7.5-1.6 16.6-8.4 20.5-6.6 3.8-16.7 3.5-21.9-2.2C2.5 27 2.3 18 5.6 11.4 8.4 5.7 14.2 2.5 20.5 2.8z",
-    "M21.6 3.4c6.9.3 14.4 3.9 16.1 10.8 1.9 7.6-2.3 16.4-9 20.2-6.7 3.8-17.1 3.4-22-2.7C2.4 27 2.9 18.7 5.9 12.6 8.9 6.6 15.1 3.1 21.6 3.4z"
-  ];
-  function sosyal(ad, href, i) {
+  // Footer sosyal ikonları — markanın kendi ikon seti (Drive › sosyal medya ikonları, bej)
+  function sosyal(ad, href) {
     return '<a href="' + href + '" target="_blank" rel="noopener" aria-label="' + ad + '">' +
-      '<svg class="halka" viewBox="0 0 42 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="' + HALKALAR[i % HALKALAR.length] + '"/></svg>' +
-      '<span class="ic">' + IC[ad.toLowerCase()] + '</span></a>';
+      '<img src="assets/img/web/ik-' + ad.toLowerCase() + '_bej.webp" alt="" width="160" height="160" loading="lazy"></a>';
   }
 
   /* ---------- Header / menü / footer ---------- */
@@ -42,16 +34,16 @@
   function headerHTML() {
     return '<div class="kap site-header__ic">' +
       '<button class="hamburger" type="button" aria-label="Menüyü aç" data-i18n-aria="menu_ac" aria-expanded="false" aria-controls="menu-panel"><span></span><span></span><span></span></button>' +
-      '<a class="site-logo" href="index.html" aria-label="Obruk ana sayfa"><img src="assets/img/web/logo-koyu.webp" alt="Obruk" width="240" height="240"></a>' +
-      '<div class="header-sag">' + dilHTML +
-      '<a class="ikon-btn" href="' + SITE.instagram + '" target="_blank" rel="noopener" aria-label="Instagram">' + IC.instagram + '</a>' +
-      '<a class="btn" href="' + SITE.rezervasyon + '" data-i18n="rezervasyon">Rezervasyon</a>' +
+      '<a class="site-logo" href="index.html" aria-label="Obruk ana sayfa"><img src="assets/img/web/logo-halka-koyu.webp" alt="Obruk" width="360" height="355"></a>' +
+      '<div class="header-sag">' +
+      '<a class="btn btn--rez" href="' + SITE.rezervasyon + '" data-i18n="rezervasyon">Rezervasyon</a>' +
+      dilHTML +
       '</div></div>';
   }
 
   function menuHTML() {
     return '<div class="menu-panel" id="menu-panel" role="dialog" aria-modal="true" aria-label="Menü">' +
-      '<img class="menu-panel__duvar" src="assets/img/web/duvar.webp" alt="" aria-hidden="true">' +
+      '<img class="menu-panel__duvar" src="assets/img/web/menu-figurler.webp" alt="" aria-hidden="true">' +
       '<button class="menu-kapat" type="button" aria-label="Kapat" data-i18n-aria="kapat"></button>' +
       '<ul class="menu-liste">' +
       '<li><a href="hikaye.html" data-i18n="m_hikaye">Hikaye</a></li>' +
@@ -61,21 +53,18 @@
       '<li><a href="kariyer.html" data-i18n="m_kariyer">Kariyer</a></li>' +
       '<li><a href="iletisim.html" data-i18n="m_iletisim">İletişim</a></li>' +
       '</ul>' +
-      '<div class="menu-alt">' + dilHTML +
-      '<a href="' + SITE.instagram + '" target="_blank" rel="noopener">' + IC.instagram + ' Instagram</a></div>' +
       '</div>';
   }
 
   function footerHTML() {
-    return '<div class="kap site-footer__ust">' + dilHTML + '</div>' +
-      '<div class="kap site-footer__grid">' +
+    return '<div class="kap site-footer__grid">' +
         '<div class="f-marka">' +
-          '<a href="index.html" aria-label="Obruk"><svg class="f-halka" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M26 4c11 0 22 7 22 20 0 13-10 24-23 24S4 38 4 26 13 4 26 4z"/><path d="M22 9c10-2 21 6 21 17 0 10-7 19-18 19S8 38 9 27c1-10 5-16 13-18z" stroke-width="2"/></svg><img src="assets/img/web/logotype-beyaz.webp" alt="Obruk" width="600" height="251" loading="lazy"></a>' +
+          '<a href="index.html" aria-label="Obruk"><img src="assets/img/web/logo-yatay-krem.webp" alt="Obruk" width="900" height="199" loading="lazy"></a>' +
           '<p class="f-adres">KNC Meydan Sitesi, Kaldırım Cad.<br>Çengelköy, Üsküdar / İstanbul</p>' +
           '<div class="f-sosyal">' +
-            sosyal("Instagram", SITE.instagram, 0) + sosyal("TikTok", SITE.tiktok, 1) +
-            sosyal("YouTube", SITE.youtube, 2) + sosyal("Facebook", SITE.facebook, 3) +
-            sosyal("LinkedIn", SITE.linkedin, 4) +
+            sosyal("Instagram", SITE.instagram) + sosyal("TikTok", SITE.tiktok) +
+            sosyal("YouTube", SITE.youtube) + sosyal("Facebook", SITE.facebook) +
+            sosyal("LinkedIn", SITE.linkedin) +
           '</div>' +
         '</div>' +
         '<nav class="f-kolon" aria-label="Obruk"><h3>Obruk</h3><ul>' +
