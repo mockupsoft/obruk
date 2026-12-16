@@ -151,11 +151,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 @media (max-width: 760px) {
   :root { --header-h: 78px; }
-  .site-header__ic { grid-template-columns: auto 1fr auto; gap: 10px; }
-  .site-logo { width: 62px; justify-self: center; }
-  .header-sag { gap: 10px; }
-  .header-sag .btn { padding: 8px 9px; font-size: 9px; letter-spacing: .1em; border-width: 2px; }
-  .header-sag .dil { font-size: 10.5px; letter-spacing: .1em; gap: 3px; }
+  .site-header__ic { grid-template-columns: auto 1fr auto; gap: 10px; position: relative; }
+  /* Logo ekranın tam ortasında: yan öğelerin genişliğinden bağımsız */
+  .site-logo { width: 58px; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+  .header-sag { gap: 8px; }
+  .header-sag .btn { padding: 8px 7px; font-size: 8.5px; letter-spacing: .08em; border-width: 2px; }
+  .header-sag .dil { font-size: 10px; letter-spacing: .06em; gap: 2px; }
   .hamburger { width: 28px; height: 20px; }
   .hamburger span { height: 2.5px; }
 }
