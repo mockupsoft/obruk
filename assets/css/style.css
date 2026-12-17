@@ -138,7 +138,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .hamburger span { display: block; height: 3px; background: currentColor; border-radius: 3px; transition: transform .3s; }
 .hamburger:hover span:nth-child(2) { transform: translateX(6px); }
 
-.site-logo { display: block; width: 96px; }
+.site-logo { display: block; width: 66px; }
 .site-logo img { width: 100%; }
 
 .header-sag { justify-self: end; display: flex; align-items: center; gap: 22px; }
@@ -153,7 +153,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   :root { --header-h: 78px; }
   .site-header__ic { grid-template-columns: auto 1fr auto; gap: 10px; position: relative; }
   /* Logo ekranın tam ortasında: yan öğelerin genişliğinden bağımsız */
-  .site-logo { width: 58px; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+  .site-logo { width: 50px; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
   .header-sag { gap: 8px; }
   .header-sag .btn { padding: 8px 7px; font-size: 8.5px; letter-spacing: .08em; border-width: 2px; }
   .header-sag .dil { font-size: 10px; letter-spacing: .06em; gap: 2px; }
@@ -176,18 +176,18 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .menu-panel.acik { opacity: 1; visibility: visible; }
 .menu-panel__duvar {
-  position: absolute; right: 0; top: 50%; width: min(1500px, 115vw); max-width: none;
-  transform: translateY(-50%) translateX(40px);
+  position: absolute; left: 0; top: 50%; width: min(1500px, 115vw); max-width: none;
+  transform: translateY(-50%) translateX(-40px) scaleX(-1);
   opacity: 0; pointer-events: none;
   transition: opacity .8s var(--ease) .1s, transform 1.2s var(--ease) .1s;
 }
-.menu-panel.acik .menu-panel__duvar { opacity: 1; transform: translateY(-50%) translateX(0); }
-@media (max-width: 760px) { .menu-panel__duvar { width: 190vw; right: -45vw; } }
+.menu-panel.acik .menu-panel__duvar { opacity: 1; transform: translateY(-50%) translateX(0) scaleX(-1); }
+@media (max-width: 760px) { .menu-panel__duvar { width: 190vw; left: -45vw; } }
 .menu-kapat { position: absolute; top: clamp(24px, 5vw, 56px); right: clamp(24px, 6vw, 80px); width: 40px; height: 40px; z-index: 2; }
 .menu-kapat::before, .menu-kapat::after { content: ""; position: absolute; left: 4px; right: 4px; top: 50%; height: 1.5px; background: currentColor; }
 .menu-kapat::before { transform: rotate(45deg); }
 .menu-kapat::after { transform: rotate(-45deg); }
-.menu-liste { list-style: none; margin: auto 0; padding: 0; position: relative; z-index: 1; }
+.menu-liste { list-style: none; margin: auto 0 auto auto; text-align: right; padding: 0; position: relative; z-index: 1; }
 .menu-liste li { overflow: hidden; }
 .menu-liste a {
   display: inline-block;
